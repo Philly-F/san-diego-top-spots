@@ -3,10 +3,11 @@
     "version": "1.0.0",
     "scripts": {
         "test": "npx playwright test",
-        "postinstall": "npx playwright install"
+        "start": "npx node-static . -p 8888",
+        "postinstall": "npx playwright install chromium"
     },
     "devDependencies": {
-        "@playwright/test": "^1.52.0",
+        "@playwright/test": "^1.59.1",
         "node-static": "^0.7.11"
     },
     "dependencies": {

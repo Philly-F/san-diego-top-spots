@@ -1,0 +1,85 @@
+/* this styles the whole page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+
+  /* add background image of San Diego */
+  background-image: url("images/sandiego.jpg");
+
+  /* makes image fill the screen */
+  background-size: cover;
+  background-position: center;
+
+  /* prevents image from repeating */
+  background-repeat: no-repeat;
+
+  /* keeps background in place */
+  background-attachment: fixed;
+}
+
+/* main container that holds everything */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* main title and subtitle */
+h1,
+.subtitle {
+  color: white;
+  text-align: center;
+
+  /* added shadow so text is easier to read on top of picture */
+  text-shadow: 2px 2px 6px black;
+}
+
+/* spacing under title */
+h1 {
+  margin-bottom: 10px;
+}
+
+/* spacing under subtitle */
+.subtitle {
+  margin-bottom: 25px;
+}
+
+/* table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+  /* make table a little transparent so background shows through */
+  background-color: rgba(255, 255, 255, 0.40);
+
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* table cells */
+th,
+td {
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+
+  /* make cells easier to read */
+  background-color: rgba(255, 255, 255, 0.60);
+}
+
+/* table header row */
+th {
+  background-color: rgba(230, 230, 230, 0.95);
+}
+
+/* style the Google Maps links to appear like button */
+a {
+  display: inline-block;
+  background-color: #2b6cb0;
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+}

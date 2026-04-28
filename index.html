@@ -1,14 +1,37 @@
 <!DOCTYPE html>
 <html>
-
 <head>
-    <meta charset="utf-8">
+  <meta charset="utf-8">
+  <title>San Diego Top Spots</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Write your markup here -->
+  <div class="container">
+    <!-- main title -->
+    <h1>San Diego Top Spots</h1>
 
-    <!-- Don't forget to add your <script> tag here -->
+    <!-- short subtitle -->
+    <p class="subtitle">Explore a few fun places to visit in San Diego.</p>
+
+    <!-- table for the top spots -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+
+      <!-- JavaScript will add rows here -->
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+
+  <!-- jQuery library -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- my JavaScript file -->
+  <script src="main.js"></script>
 </body>
-
 </html>
